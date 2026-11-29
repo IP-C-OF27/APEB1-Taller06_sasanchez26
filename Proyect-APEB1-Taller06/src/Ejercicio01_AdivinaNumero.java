@@ -26,13 +26,15 @@ public class Ejercicio01_AdivinaNumero {
             }
             else
                 if (numAle > numAdv)
-                System.out.println("MAL, es mayor!!!!, te quedan " + (intentos) + " intentos");
+                System.out.println("MAL, es mayor!!!!, te quedan " + (intentos) 
+                        + " intentos");
                 else
-                    System.out.println("MAL, es menor, te quedan " + (3 - intentos) + " intentos");
+                    System.out.println("MAL, es menor, te quedan " + (3 - 
+                            intentos) + " intentos");
             intentos++;
         }
         if (numAdv != numAle)
-        System.out.println("GAME OVER");
+        System.out.println("GAME OVER, el numero era " + numAle);
     }
 }
 /***
@@ -41,8 +43,9 @@ public class Ejercicio01_AdivinaNumero {
 Pienso en Num (0-20), adivina: 10
 MAL, es menor, te quedan 2 intentos
 5
-MAL, es menor, te quedan 1 intentos
-2
-BIEN, ADIVINASTE
-BUILD SUCCESSFUL (total time: 17 seconds)
+MAL, es mayor!!!!, te quedan 2 intentos
+7
+MAL, es menor, te quedan 0 intentos
+GAME OVER, el numero era 6
+BUILD SUCCESSFUL (total time: 7 seconds)
  */

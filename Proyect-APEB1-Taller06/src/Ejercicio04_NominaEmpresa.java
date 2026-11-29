@@ -17,7 +17,9 @@ Nombre 5              12                  $2                $24
 public class Ejercicio04_NominaEmpresa {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
-        String nombre, result;
+        String nombre; 
+        String result = "NOMBRE\t\tNUMERO DE DIAS TRABAJADOS\tCOSTO DEL DIA\t"
+                + "CANTIDAD A CANCELAR\n";
         int dias;
         double costoDia, cantCancelar;
         for (int cont = 1; cont <= 5; cont++) {
@@ -28,14 +30,44 @@ public class Ejercicio04_NominaEmpresa {
             dias = tcl.nextInt();
             System.out.print("Costo del dia: ");
             costoDia = tcl.nextDouble();
+            tcl.nextLine();
             cantCancelar = dias * costoDia;
-            result = tcl.nextLine();
-            result += "Empleado " + cont + dias + costoDia + cantCancelar;
+            result += nombre + "\t\t" + dias + "\t\t\t" + costoDia + "\t" + 
+                    cantCancelar + "\n";
         }
+        System.out.println("\n" + result);
     }
 }
-
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run:
+Empleado: 1
+Nombre: Nombre 1
+Nro de dias trabajados: 10
+Costo del dia: 2,5
+Empleado: 2
+Nombre: Nombre 2
+Nro de dias trabajados: 11
+Costo del dia: 2
+Empleado: 3
+Nombre: Nombre 3
+Nro de dias trabajados: 9
+Costo del dia: 3
+Empleado: 4
+Nombre: Nombre 4
+Nro de dias trabajados: 5
+Costo del dia: 4
+Empleado: 5
+Nombre: Nombre 5
+Nro de dias trabajados: 12
+Costo del dia: 2
+
+NOMBRE		NUMERO DE DIAS TRABAJADOS	COSTO DEL DIA	CANTIDAD A CANCELAR
+Nombre 1		10			2.5                 25.0
+Nombre 2		11			2.0                 22.0
+Nombre 3		9			3.0                 27.0
+Nombre 4		5			4.0                 20.0
+Nombre 5		12			2.0                 24.0
+
+BUILD SUCCESSFUL (total time: 51 seconds)
  */
