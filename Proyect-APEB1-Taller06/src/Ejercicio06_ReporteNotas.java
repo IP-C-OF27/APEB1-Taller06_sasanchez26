@@ -39,19 +39,20 @@ public class Ejercicio06_ReporteNotas {
 /***
  * EVIDENCIA DEL RUN:
  * run:
-Ingrese el nombre del estudiante 1: Estudiante 1
+Ingrese el nombre del estudiante 1: Miguel
 Ingrese el promedio de ciclo del estudiante: 10
-Ingrese el nombre del estudiante 2: Estudiante 2
+Ingrese el nombre del estudiante 2: Ximena
 Ingrese el promedio de ciclo del estudiante: 6,9
-Ingrese el nombre del estudiante 3: Estudiante 3
+Ingrese el nombre del estudiante 3: Valentina
 Ingrese el promedio de ciclo del estudiante: 7
-Ingrese el nombre del estudiante 4: Estudiante 4
+Ingrese el nombre del estudiante 4: Sofia
 Ingrese el promedio de ciclo del estudiante: 5
 
 NOMBRE DEL ESTUDIANTE	PROMEDIO	ESTADO
-Estudiante 1		10.0		Aprobado
-Estudiante 2		6.9		Reprobado
-Estudiante 3		7.0		Aprobado
-Estudiante 4		5.0		Reprobado
-BUILD SUCCESSFUL (total time: 39 seconds)
+Miguel                    10.0		Aprobado
+Ximena                    6.9		Reprobado
+Valentina		  7.0		Aprobado
+Sofia                     5.0		Reprobado
+
+BUILD SUCCESSFUL (total time: 42 seconds)
  */

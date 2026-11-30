@@ -42,32 +42,32 @@ public class Ejercicio04_NominaEmpresa {
  * EVIDENCIA DEL RUN:
  * run:
 Empleado: 1
-Nombre: Nombre 1
+Nombre: Santiago
 Nro de dias trabajados: 10
 Costo del dia: 2,5
 Empleado: 2
-Nombre: Nombre 2
+Nombre: Alejandro
 Nro de dias trabajados: 11
 Costo del dia: 2
 Empleado: 3
-Nombre: Nombre 3
+Nombre: Miguel
 Nro de dias trabajados: 9
 Costo del dia: 3
 Empleado: 4
-Nombre: Nombre 4
+Nombre: Andres
 Nro de dias trabajados: 5
 Costo del dia: 4
 Empleado: 5
-Nombre: Nombre 5
+Nombre: Angel
 Nro de dias trabajados: 12
 Costo del dia: 2
 
 NOMBRE		NUMERO DE DIAS TRABAJADOS	COSTO DEL DIA	CANTIDAD A CANCELAR
-Nombre 1		10			2.5                 25.0
-Nombre 2		11			2.0                 22.0
-Nombre 3		9			3.0                 27.0
-Nombre 4		5			4.0                 20.0
-Nombre 5		12			2.0                 24.0
+Santiago		10			2.5                 25.0
+Alejandro		11			2.0                 22.0
+Miguel                  9			3.0                 27.0
+Andres                  5			4.0                 20.0
+Angel                   12			2.0                 24.0
 
-BUILD SUCCESSFUL (total time: 51 seconds)
+BUILD SUCCESSFUL (total time: 1 minute 0 seconds)
  */
